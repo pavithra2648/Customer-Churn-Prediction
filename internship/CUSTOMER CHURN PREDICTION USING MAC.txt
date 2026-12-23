@@ -1,0 +1,128 @@
+CUSTOMER CHURN PREDICTION USING MACHINE LEARNING
+INTERNSHIP PROJECT – TASK DETAILS
+
+PROJECT OBJECTIVE:
+To develop a Machine Learning model that predicts whether a customer will continue using a service or leave the company.
+
+DATASET:
+IBM Telco Customer Churn Dataset
+Total Records: 7,043 customers
+Target Column: Churn (Yes/No)
+
+----------------------------------------
+TASK DETAILS
+----------------------------------------
+
+TASK 1: DATASET COLLECTION
+- Download the customer churn dataset.
+- Extract the CSV file.
+- Load the dataset using Python and Pandas.
+
+TASK 2: UNDERSTANDING THE DATASET
+- Display the first five records.
+- Check the number of rows and columns.
+- Identify column names and data types.
+- Understand the meaning of each column.
+
+TASK 3: DATA CLEANING
+- Check missing values.
+- Identify duplicate records.
+- Convert TotalCharges into numeric format.
+- Handle missing values.
+
+TASK 4: DATA PREPROCESSING
+- Identify categorical columns.
+- Remove unnecessary customer ID column.
+- Separate input features (X) and target (y).
+- Convert categorical data into numerical values.
+- Encode the target column.
+
+TASK 5: EXPLORATORY DATA ANALYSIS (EDA)
+- Analyse customer churn distribution.
+- Calculate churn percentage.
+- Create graphs and visualizations.
+- Analyse customer behaviour and patterns.
+
+TASK 6: IDENTIFY IMPORTANT FEATURES
+- Find the features that influence customer churn.
+- Analyse contract type, tenure and monthly charges.
+- Identify important customer characteristics.
+
+TASK 7: FEATURE ENGINEERING AND SELECTION
+- Create useful features if required.
+- Select relevant input features.
+- Prepare the dataset for model training.
+
+TASK 8: TRAIN-TEST SPLIT
+- Divide the dataset into training and testing data.
+- Use the training data to build the model.
+- Use the testing data to evaluate the model.
+
+TASK 9: LOGISTIC REGRESSION
+- Build a Logistic Regression model.
+- Train the model.
+- Predict customer churn.
+
+TASK 10: DECISION TREE AND RANDOM FOREST
+- Build a Decision Tree model.
+- Build a Random Forest model.
+- Train both models.
+- Generate predictions.
+
+TASK 11: MODEL EVALUATION
+- Calculate accuracy.
+- Calculate precision.
+- Calculate recall.
+- Calculate F1-score.
+- Generate a confusion matrix.
+
+TASK 12: MODEL COMPARISON
+- Compare Logistic Regression.
+- Compare Decision Tree.
+- Compare Random Forest.
+- Identify the best-performing model.
+
+TASK 13: PREDICT NEW CUSTOMERS
+- Provide new customer information.
+- Use the trained model to make predictions.
+- Predict whether the customer is likely to stay or leave.
+
+----------------------------------------
+FINAL PROJECT DELIVERABLES
+----------------------------------------
+
+1. Preprocessed Dataset
+2. Python Source Code
+3. Trained Machine Learning Models
+4. Model Evaluation Results
+5. Model Comparison Report
+6. Project Documentation (PDF)
+
+----------------------------------------
+CURRENT PROJECT STATUS
+----------------------------------------
+
+Completed:
+1. Dataset Collection
+2. Understanding Dataset
+3. Data Cleaning
+4. Data Preprocessing
+
+PROJECT PROGRESS: 4 / 13 TASKS COMPLETED
+
+----------------------------------------
+TOOLS AND TECHNOLOGIES
+----------------------------------------
+
+Programming Language: Python
+IDE: Visual Studio Code
+Libraries:
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+Dataset Format: CSV
+Machine Learning Type: Supervised Learning
+Problem Type: Classification
