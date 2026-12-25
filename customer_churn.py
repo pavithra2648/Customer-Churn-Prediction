@@ -104,7 +104,7 @@ plt.title("Customer Churn Distribution")
 plt.xlabel("Churn")
 plt.ylabel("Number of Customers")
 
-plt.show()
+plt.savefig("churn_distribution.png", dpi=300, bbox_inches="tight")
 # 4. Analyse churn based on contract type
 
 sns.countplot(x="Contract", hue="Churn", data=data)
@@ -113,7 +113,8 @@ plt.title("Customer Churn Based on Contract Type")
 plt.xlabel("Contract Type")
 plt.ylabel("Number of Customers")
 
-plt.show()
+plt.savefig("contract_churn.png", dpi=300, bbox_inches="tight")
+plt.close()
 # 5. Calculate churn percentage based on contract type
 
 contract_churn = pd.crosstab(
@@ -132,7 +133,7 @@ plt.title("Customer Churn Based on Tenure")
 plt.xlabel("Churn Status")
 plt.ylabel("Tenure (Months)")
 
-plt.show()
+plt.savefig("tenure_churn.png", dpi=300, bbox_inches="tight")
 # 7. Analyse customer churn based on monthly charges
 
 sns.boxplot(x="Churn", y="MonthlyCharges", data=data)
@@ -141,7 +142,7 @@ plt.title("Customer Churn Based on Monthly Charges")
 plt.xlabel("Churn Status")
 plt.ylabel("Monthly Charges")
 
-plt.show()
+plt.savefig("monthly_charges.png", dpi=300, bbox_inches="tight")
 # 8. Analyse customer churn based on internet service
 
 sns.countplot(x="InternetService", hue="Churn", data=data)
@@ -150,7 +151,7 @@ plt.title("Customer Churn Based on Internet Service")
 plt.xlabel("Internet Service")
 plt.ylabel("Number of Customers")
 
-plt.show()
+plt.savefig("internet_service.png", dpi=300, bbox_inches="tight")
 # 9. Analyse customer churn based on payment method
 
 sns.countplot(x="PaymentMethod", hue="Churn", data=data)
@@ -160,7 +161,7 @@ plt.xlabel("Payment Method")
 plt.ylabel("Number of Customers")
 plt.xticks(rotation=30)
 
-plt.show()
+plt.savefig("payment_method.png", dpi=300, bbox_inches="tight")
 # 10. Analyse churn based on monthly charges
 
 sns.histplot(
@@ -175,7 +176,7 @@ plt.title("Monthly Charges Distribution by Churn")
 plt.xlabel("Monthly Charges")
 plt.ylabel("Number of Customers")
 
-plt.show()
+plt.savefig("monthly_distribution.png", dpi=300, bbox_inches="tight")
 # 11. Analyse customer churn based on Internet Service
 
 sns.countplot(x="InternetService", hue="Churn", data=data)
@@ -184,7 +185,7 @@ plt.title("Customer Churn Based on Internet Service")
 plt.xlabel("Internet Service")
 plt.ylabel("Number of Customers")
 
-plt.show()
+plt.savefig("internet_service_2.png", dpi=300, bbox_inches="tight")
 # 12. Analyse customer churn based on Payment Method
 
 sns.countplot(x="PaymentMethod", hue="Churn", data=data)
@@ -194,7 +195,7 @@ plt.xlabel("Payment Method")
 plt.ylabel("Number of Customers")
 plt.xticks(rotation=30)
 
-plt.show()
+plt.savefig("payment_method_2.png", dpi=300, bbox_inches="tight")
 # 13. Average Monthly Charges Based on Churn
 
 average_charges = data.groupby("Churn")["MonthlyCharges"].mean()
@@ -223,7 +224,7 @@ sns.heatmap(
 )
 
 plt.title("Correlation Heatmap")
-plt.show()
+plt.savefig("correlation_heatmap.png", dpi=300, bbox_inches="tight")
 # Task 6: Prepare Data for Feature Importance
 
 from sklearn.ensemble import RandomForestClassifier
@@ -278,7 +279,7 @@ plt.title("Top 10 Important Features")
 plt.xlabel("Importance Score")
 plt.ylabel("Features")
 
-plt.show()
+plt.savefig("feature_importance.png", dpi=300, bbox_inches="tight")
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
 # -------- TASK 7: MODEL EVALUATION --------
@@ -345,7 +346,7 @@ plt.xlabel("Predicted")
 plt.ylabel("Actual")
 plt.title("Confusion Matrix")
 
-plt.show()
+plt.savefig("confusion_matrix.png", dpi=300, bbox_inches="tight")
 # Step 7: Classification Report
 
 print("\nClassification Report:")
@@ -423,7 +424,7 @@ plt.title("Predicted Customer Churn Distribution")
 plt.xlabel("Customer Status")
 plt.ylabel("Number of Customers")
 
-plt.show()
+plt.savefig("predicted_churn.png", dpi=300, bbox_inches="tight")
 # Task 13: Visualize Predictions
 
 prediction_results = pd.Series(y_pred_balanced).map({
@@ -444,7 +445,7 @@ plt.title("Predicted Customer Churn Distribution")
 plt.xlabel("Customer Status")
 plt.ylabel("Number of Customers")
 
-plt.show()
+plt.savefig("predicted_churn_2.png", dpi=300, bbox_inches="tight")
 # Task 14: Save Model Performance Results
 
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
